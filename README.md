@@ -36,9 +36,13 @@ The proof files and QA tests are also available automatically via GitHub Actions
 
 When you update your font (new version or new release), please report all notable changes here, with a date.
 [Font Versioning](https://github.com/googlefonts/gf-docs/tree/main/Spec#font-versioning) is based on semver. 
-Changelog example:
 
-
+**31 December 2026. Variable font, unreleased (version number still 1.001)**
+- Removed the overlapping paths from all 210 affected glyphs, so text can be stroked or outlined without stray lines ([#10](https://github.com/ateliertriay/bricolage/issues/10)).
+- `&` now switches between an open and a closed loop at optical size 74.
+- Tidied small protrusions on `¥`, `₩`, `Į` and `į`.
+- Widths, kerning and mark positions are unchanged. See [the notes](documentation/overlap-removal.md) for details.
+- Added `scripts/check_overlaps.py`, which lists overlapping glyphs.
 
 ## License
 
