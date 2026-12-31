@@ -18,7 +18,7 @@ Fixes [#10](https://github.com/ateliertriay/bricolage/issues/10): stray lines in
 
 Advance widths, kerning and mark positions do not change. Filled shapes match at the masters apart from rounding and the clean-ups below. In between, edges move by about 1 unit (of 1000) in a typical affected glyph, and about 4.5 at worst (`Oslash`). Very sharp inner corners, such as those in `Oslash`, can recede by up to about 10 units along their point.
 
-Small deliberate clean-ups, worth a designer's eye:
+Small deliberate clean-ups:
 
 * `yen`, `won`: the bars poked slightly through the far side of the light diagonals. They now stop inside the stroke.
 * `Iogonek`, `iogonek` and similar: the ogonek stuck out up to 8 units past the stem. It is now flush.
